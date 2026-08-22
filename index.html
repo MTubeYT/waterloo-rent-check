@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Waterloo Rent Check — Is your student rent fair?</title>
+  <meta name="description" content="Check whether a Waterloo student rental or sublet looks fairly priced. Free beta estimator for UW and Laurier renters, plus building-specific pages." />
+  <link rel="canonical" href="https://YOURDOMAIN.ca/" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <nav class="nav shell">
+    <a class="brand" href="/"><span class="brand-mark">W</span> Waterloo Rent Check</a>
+    <div class="nav-links"><a href="#buildings">Buildings</a><a href="#submit">Submit your rent</a><a href="#faq">FAQ</a></div>
+  </nav>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-copy">
+        <span class="badge">Built for UW + Laurier renters</span>
+        <h1>Is that Waterloo rent <em>actually</em> a good deal?</h1>
+        <p class="lede">Enter the price and setup. Get a quick fair-range estimate before committing to an expensive lease or sublet.</p>
+        <div class="trust-row"><span>✓ No signup</span><span>✓ Under 60 seconds</span><span>✓ Free</span></div>
+      </div>
+
+      <form id="rent-checker" class="checker-card">
+        <div class="field wide"><label for="rent">Monthly asking rent</label><div class="money-input"><span>$</span><input id="rent" name="rent" inputmode="numeric" value="950" pattern="[0-9]*" required /><span>CAD</span></div></div>
+        <div class="field wide"><label for="building">Building</label><select id="building" name="building"><option value="other">Other / not listed</option><option value="preston-house">Preston House</option><option value="icon-waterloo">ICON Waterloo</option><option value="society-145">Society 145</option><option value="king-street-towers">King Street Towers</option></select></div>
+        <div class="field"><label for="type">Housing type</label><select id="type" name="type"><option value="shared">Private room in shared apartment</option><option value="basement">Basement unit</option><option value="studio">Studio</option><option value="apartment">Private apartment</option></select></div>
+        <div class="field"><label for="term">Term</label><select id="term" name="term"><option value="fall">Fall (Sep–Dec)</option><option value="winter">Winter (Jan–Apr)</option><option value="spring">Spring / Summer (May–Aug)</option></select></div>
+        <div class="field wide"><label for="distance">Walk / transit time to UW</label><select id="distance" name="distance"><option value="under5">Under 5 minutes</option><option value="5to15" selected>5–15 minutes</option><option value="15to30">15–30 minutes</option><option value="over30">30+ minutes</option></select></div>
+        <div class="extras wide"><span class="extras-title">Included / features</span><label><input type="checkbox" name="privateBathroom" /> Private bathroom</label><label><input type="checkbox" name="utilitiesIncluded" checked /> Utilities included</label><label><input type="checkbox" name="furnished" checked /> Furnished</label><label><input type="checkbox" name="parking" /> Parking included</label></div>
+        <button class="primary wide" type="submit">Check this rent →</button><p class="micro wide">Free beta estimate. No account required.</p>
+      </form>
+    </section>
+
+    <section id="result" class="result-card" hidden>
+      <div class="result-top"><div><span class="eyebrow">Your result</span><h2 data-verdict>Fair</h2><p data-description></p></div><div class="score-pill"><span>Estimated fair range</span><strong data-range></strong><small data-mid></small></div></div>
+      <div class="delta-row"><div><span>Asking rent</span><strong data-asking></strong></div><div><span>Vs. benchmark</span><strong data-diff></strong></div><div><span>4-month impact</span><strong data-impact></strong></div></div>
+      <div class="money-zone"><div><span class="eyebrow">Before you sign</span><h3>Use the rent check to make a better decision.</h3><p>If the place looks reasonable, the next expensive mistakes usually happen in the lease, insurance, or move-in stage.</p></div><div class="cta-stack"><a class="primary" data-square-one target="_blank" rel="noopener noreferrer">Compare tenant insurance →</a><a class="secondary" data-contract-check target="_blank" rel="noopener noreferrer">Check a Canadian lease →</a><span class="affiliate-note" data-affiliate-note></span></div></div>
+      <div class="beta-note"><strong>Beta, not an appraisal.</strong> <span data-building-line></span> The current benchmark starts from public UW off-campus housing estimates and transparent feature/season adjustments.</div>
+    </section>
+
+    <section id="buildings" class="section shell"><span class="eyebrow">Building pages</span><h2>Check popular Waterloo student buildings.</h2><p class="section-copy">These pages are designed to become the organic-search engine for the site. Each gives renters a direct path into the estimator and lets us collect comparable rent submissions over time.</p><div class="card-grid">
+      <a class="building-card" href="/buildings/preston-house.html"><span class="kicker">315 King St N</span><h3>Preston House</h3><p>Furnished student housing near Waterloo and Laurier.</p><span class="go">Check rent →</span></a>
+      <a class="building-card" href="/buildings/icon-waterloo.html"><span class="kicker">330 Phillip St</span><h3>ICON Waterloo</h3><p>Large student-oriented development directly across from UW.</p><span class="go">Check rent →</span></a>
+      <a class="building-card" href="/buildings/society-145.html"><span class="kicker">145 Columbia St W</span><h3>Society 145</h3><p>Modern high-rise student housing near UW and the ION.</p><span class="go">Check rent →</span></a>
+      <a class="building-card" href="/buildings/king-street-towers.html"><span class="kicker">333 / 339 King St N</span><h3>King Street Towers</h3><p>Furnished multi-bedroom student suites on King Street.</p><span class="go">Check rent →</span></a>
+    </div></section>
+
+    <section class="section shell"><span class="eyebrow">Why this works</span><h2>The useful part gets better as people use it.</h2><div class="three-grid"><article><strong>01</strong><h3>Free estimate</h3><p>A renter gets value immediately without creating an account.</p></article><article><strong>02</strong><h3>Anonymous rent data</h3><p>Users can contribute the price they were actually offered, giving us building-level comparables.</p></article><article><strong>03</strong><h3>High-intent referrals</h3><p>People checking a lease are close to spending money on housing-related services, which is where monetization fits naturally.</p></article></div></section>
+
+    <section id="submit" class="section shell"><div class="submit-panel"><div><span class="eyebrow">Help build the dataset</span><h2>What rent were you offered?</h2><p>No name, student number, phone number, or account required. The goal is simply to build better Waterloo comparables.</p></div>
+      <form class="submission-form" name="rent-submission" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="rent-submission" /><p hidden><label>Don’t fill this out: <input name="bot-field" /></label></p>
+        <div class="field"><label>Building</label><select name="building" required><option value="">Choose…</option><option>Preston House</option><option>ICON Waterloo</option><option>Society 145</option><option>King Street Towers</option><option>Other</option></select></div>
+        <div class="field"><label>Monthly rent (CAD)</label><input name="monthly-rent" inputmode="numeric" placeholder="950" required /></div>
+        <div class="field"><label>Term</label><select name="term" required><option>Fall</option><option>Winter</option><option>Spring / Summer</option></select></div>
+        <div class="field"><label>Room type</label><select name="room-type" required><option>Private room in shared unit</option><option>Shared room</option><option>Studio</option><option>1-bedroom</option><option>Other</option></select></div>
+        <div class="field"><label>Year offered</label><input name="year" inputmode="numeric" value="2026" required /></div>
+        <div class="field"><label>Utilities included?</label><select name="utilities"><option>Yes</option><option>No</option><option>Some / unsure</option></select></div>
+        <button class="primary full" type="submit" data-track="rent_submission">Submit anonymously →</button><p class="form-note full">By submitting, you confirm the information is based on a real rental or sublet offer. Do not include anyone’s personal information.</p>
+      </form></div></section>
+
+    <section id="faq" class="section shell"><span class="eyebrow">FAQ</span><h2>Before you trust the number.</h2><div class="faq">
+      <details><summary>Is this an appraisal?</summary><p>No. It is a beta comparison tool, not professional real-estate or legal advice.</p></details>
+      <details><summary>Why does the term matter?</summary><p>Waterloo student housing demand changes materially by academic term, especially for sublets.</p></details>
+      <details><summary>Will building-specific prices appear?</summary><p>Yes, once enough usable submissions exist. Until then, the site avoids pretending it has a reliable building median.</p></details>
+      <details><summary>How does the site make money?</summary><p>The free checker can refer users to relevant optional housing services. A paid building report can be tested later once enough community data exists to make it worth paying for.</p></details>
+    </div></section>
+
+    <section class="sources shell"><h2>Public benchmark sources</h2><p>The initial model uses University of Waterloo off-campus housing guidance as a baseline. Building pages use information published by the respective properties. Community-submitted prices will be kept separate from public-source facts.</p><div class="source-links"><a href="https://uwaterloo.ca/off-campus-housing/before-you-rent" target="_blank" rel="noopener">University of Waterloo — Before you rent ↗</a><a href="https://www.ontario.ca/page/guide-ontarios-standard-lease" target="_blank" rel="noopener">Ontario — Standard lease guide ↗</a></div></section>
+  </main>
+
+  <footer class="footer shell"><div><strong>Waterloo Rent Check</strong><p>Independent beta tool. Not affiliated with the University of Waterloo, Wilfrid Laurier University, or the buildings listed.</p></div><p>Estimates are informational only. Verify lease terms, property details, and any service before paying.</p></footer>
+  <script src="/assets/config.js"></script><script src="/assets/app.js"></script>
+</body>
+</html>
