@@ -49,3 +49,8 @@ Netlify Forms will collect the `rent-submission` form after deployment. In the N
 ## Next monetization experiment
 
 After enough building-level submissions exist, test a small paid report (for example: comparable prices, estimated fair offer, and negotiation checklist). The project has a `premiumReportUrl` config field ready for a future Stripe Payment Link or similar checkout.
+
+
+## Privacy
+
+A public `privacy.html` page is included and linked from the site footer. Review and update it if data collection, analytics, advertising, or partners change.
