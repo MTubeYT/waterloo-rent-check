@@ -1,65 +1,21 @@
-# Waterloo Rent Check V2
+# Waterloo Rent Check V2.5
 
-A zero-build static site intended for Netlify. It includes:
+V2.5 shifts the project from infrastructure setup toward searchable market content.
 
-- Rent estimator
-- Building-specific SEO pages
-- Anonymous rent submissions via Netlify Forms
-- Affiliate-ready housing-service CTA links
-- Search-engine files (`robots.txt`, `sitemap.xml`)
-- No database or paid hosting required for the first launch
+## What changed
 
-## Deploy on Netlify
+- Expanded from 4 to **10 building-specific SEO pages**.
+- Added a **2026 public asking-price snapshot** section to the homepage.
+- Added current public pricing tables and source links to every building page.
+- Expanded the rent-checker and anonymous-submission building lists.
+- When a user selects a known building, the result now surfaces that building's current public price snapshot without pretending it is a statistically reliable median.
+- Updated sitemap and IndexNow workflow to include all new pages.
+- Kept GA4, Search Console verification, Netlify Forms, privacy policy and IndexNow key from V2.4.
 
-1. Create a new GitHub repository.
-2. Upload the contents of this folder to the repository root.
-3. In Netlify choose **Import a Git repository → GitHub** and select the repo.
-4. No build command is needed. Publish directory is `.`.
-5. Deploy.
+## Important data rule
 
-You can also drag this entire folder into Netlify's manual upload area for an immediate test deployment.
+Public asking prices are labeled as dated snapshots, **not signed-lease medians**. User-submitted rent offers remain separate until there are enough comparable records to justify building-level statistics.
 
-## Before buying a domain
+## Deployment
 
-Use the temporary `*.netlify.app` URL first. Test the estimator, building pages, and submission form.
-
-## Turn on monetization
-
-Open `assets/config.js` and replace the normal service URLs with your approved affiliate links. Then set:
-
-```js
-affiliateEnabled: true
-```
-
-Do not claim commissions until you are actually approved by the partner.
-
-## Add your domain
-
-After you buy a domain, replace `https://YOURDOMAIN.ca` in:
-
-- `index.html`
-- `robots.txt`
-- `sitemap.xml`
-- all building pages
-
-## Rent submissions
-
-Netlify Forms will collect the `rent-submission` form after deployment. In the Netlify dashboard, open the site's Forms area to see submissions.
-
-## Next monetization experiment
-
-After enough building-level submissions exist, test a small paid report (for example: comparable prices, estimated fair offer, and negotiation checklist). The project has a `premiumReportUrl` config field ready for a future Stripe Payment Link or similar checkout.
-
-
-## Privacy
-
-A public `privacy.html` page is included and linked from the site footer. Review and update it if data collection, analytics, advertising, or partners change.
-
-
-## Analytics
-
-Google Analytics 4 is installed with Measurement ID `G-ZTY65129NR`. The privacy policy includes an analytics disclosure.
-
-## IndexNow
-
-IndexNow is configured with a root verification key file and a GitHub Actions workflow. On pushes to `main`, the workflow waits briefly for Netlify to publish and then notifies IndexNow about the site's six public URLs.
+Upload the contents of this folder to the root of the existing GitHub repository and commit. Netlify should deploy automatically. The GitHub IndexNow action will notify supported search engines after the push.

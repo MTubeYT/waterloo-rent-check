@@ -5,6 +5,8 @@
   const BASE_MONTHLY = { shared: 960, basement: 1200, studio: 1020, apartment: 2120 };
   const TERM_FACTOR = { fall: 1.05, winter: 1.0, spring: 0.78 };
   const DISTANCE_FACTOR = { under5: 1.08, "5to15": 1.04, "15to30": 0.98, over30: 0.9 };
+  const MARKET_REFERENCES = {"preston-house":{"name":"Preston House","snapshot":"Current public price: $1,150 private room","url":"/buildings/preston-house.html"},"icon-waterloo":{"name":"ICON Waterloo","snapshot":"Current rooms around $1,149–$1,350","url":"/buildings/icon-waterloo.html"},"society-145":{"name":"Society 145","snapshot":"Current whole-unit asks around $2,250–$2,400","url":"/buildings/society-145.html"},"king-street-towers":{"name":"King Street Towers","snapshot":"Official from $750; current ensuite asks ~$1,200","url":"/buildings/king-street-towers.html"},"myrez-on-lester":{"name":"MyRez on Lester","snapshot":"Official private rooms $1,060–$1,350","url":"/buildings/myrez-on-lester.html"},"wcri-fenwick":{"name":"WCRI Fenwick","snapshot":"All-inclusive shared rooms from $949","url":"/buildings/wcri-fenwick.html"},"wcri-cck":{"name":"WCRI CCK","snapshot":"All-inclusive rooms $759–$869","url":"/buildings/wcri-cck.html"},"linden-village":{"name":"Linden Village","snapshot":"Current promo rooms $622–$795","url":"/buildings/linden-village.html"},"275-larch":{"name":"275 Larch Street","snapshot":"Rooms from $800; 2BR units ~$1,875–$2,350","url":"/buildings/275-larch.html"},"bridgeport-house":{"name":"Bridgeport House","snapshot":"Private $1,030; shared option $699","url":"/buildings/bridgeport-house.html"}};
+
 
   function estimate(input) {
     let midpoint = BASE_MONTHLY[input.housingType];
@@ -73,7 +75,19 @@
       result.querySelector("[data-impact]").textContent = data.difference === 0 ? "$0" : `${data.difference > 0 ? "+" : "−"}${money.format(Math.abs(data.difference) * 4)}`;
       const building = fd.get("building");
       const buildingLine = result.querySelector("[data-building-line]");
-      if (buildingLine) buildingLine.textContent = building && building !== "other" ? `Building selected: ${form.elements.building.options[form.elements.building.selectedIndex].text}. Building-specific community pricing will replace the generic benchmark once enough submissions are collected.` : "Building-specific community pricing will replace the generic benchmark once enough submissions are collected.";
+      if (buildingLine) buildingLine.textContent = building && building !== "other" ? `Building selected: ${form.elements.building.options[form.elements.building.selectedIndex].text}. The estimate above is still a broad Waterloo benchmark; use the current public asking-price snapshot below as a second comparison.` : "Building-specific community pricing will replace the generic benchmark once enough comparable submissions are collected.";
+      const marketRef = result.querySelector("[data-market-reference]");
+      if (marketRef) {
+        const ref = MARKET_REFERENCES[building];
+        if (ref) {
+          marketRef.hidden = false;
+          marketRef.querySelector("[data-market-copy]").textContent = ref.snapshot;
+          marketRef.querySelector("[data-market-link]").href = ref.url;
+          marketRef.querySelector("[data-market-link]").textContent = `See ${ref.name} comparables →`;
+        } else {
+          marketRef.hidden = true;
+        }
+      }
       result.hidden = false;
       result.scrollIntoView({ behavior: "smooth", block: "start" });
       track("rent_check", { building, term: fd.get("term"), housing_type: fd.get("type") });
