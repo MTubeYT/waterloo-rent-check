@@ -31,6 +31,12 @@ jobs:
               "https://waterloo-rent-check.netlify.app/buildings/icon-waterloo.html",
               "https://waterloo-rent-check.netlify.app/buildings/society-145.html",
               "https://waterloo-rent-check.netlify.app/buildings/king-street-towers.html",
+              "https://waterloo-rent-check.netlify.app/buildings/myrez-on-lester.html",
+              "https://waterloo-rent-check.netlify.app/buildings/wcri-fenwick.html",
+              "https://waterloo-rent-check.netlify.app/buildings/wcri-cck.html",
+              "https://waterloo-rent-check.netlify.app/buildings/linden-village.html",
+              "https://waterloo-rent-check.netlify.app/buildings/275-larch.html",
+              "https://waterloo-rent-check.netlify.app/buildings/bridgeport-house.html",
               "https://waterloo-rent-check.netlify.app/privacy.html"
             ]
           }
