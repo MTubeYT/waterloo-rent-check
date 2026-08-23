@@ -54,3 +54,8 @@ After enough building-level submissions exist, test a small paid report (for exa
 ## Privacy
 
 A public `privacy.html` page is included and linked from the site footer. Review and update it if data collection, analytics, advertising, or partners change.
+
+
+## Analytics
+
+Google Analytics 4 is installed with Measurement ID `G-ZTY65129NR`. The privacy policy includes an analytics disclosure.
