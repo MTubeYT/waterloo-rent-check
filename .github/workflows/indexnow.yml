@@ -1,0 +1,37 @@
+name: Notify IndexNow
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  notify-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for Netlify deploy
+        run: sleep 45
+
+      - name: Submit public pages to IndexNow
+        shell: bash
+        run: |
+          curl --fail-with-body --silent --show-error \
+            -X POST 'https://api.indexnow.org/indexnow' \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            --data-binary @- <<'JSON'
+          {
+            "host": "waterloo-rent-check.netlify.app",
+            "key": "14e3f07d663b4b3eb14e02ef14ead37d",
+            "keyLocation": "https://waterloo-rent-check.netlify.app/14e3f07d663b4b3eb14e02ef14ead37d.txt",
+            "urlList": [
+              "https://waterloo-rent-check.netlify.app/",
+              "https://waterloo-rent-check.netlify.app/buildings/preston-house.html",
+              "https://waterloo-rent-check.netlify.app/buildings/icon-waterloo.html",
+              "https://waterloo-rent-check.netlify.app/buildings/society-145.html",
+              "https://waterloo-rent-check.netlify.app/buildings/king-street-towers.html",
+              "https://waterloo-rent-check.netlify.app/privacy.html"
+            ]
+          }
+          JSON
