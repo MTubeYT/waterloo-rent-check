@@ -59,3 +59,7 @@ A public `privacy.html` page is included and linked from the site footer. Review
 ## Analytics
 
 Google Analytics 4 is installed with Measurement ID `G-ZTY65129NR`. The privacy policy includes an analytics disclosure.
+
+## IndexNow
+
+IndexNow is configured with a root verification key file and a GitHub Actions workflow. On pushes to `main`, the workflow waits briefly for Netlify to publish and then notifies IndexNow about the site's six public URLs.
