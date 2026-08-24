@@ -19,3 +19,9 @@ Public asking prices are labeled as dated snapshots, **not signed-lease medians*
 ## Deployment
 
 Upload the contents of this folder to the root of the existing GitHub repository and commit. Netlify should deploy automatically. The GitHub IndexNow action will notify supported search engines after the push.
+
+
+## V2.6 monetization
+- Square One affiliate tracking enabled via `https://www.squareone.ca/waterloorentcheck`.
+- Tenant-insurance CTAs are shown on the main result area and building pages.
+- Affiliate disclosure remains visible; no customer-credit claim is shown until Square One confirms the incentive.

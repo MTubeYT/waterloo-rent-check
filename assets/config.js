@@ -1,7 +1,7 @@
 window.WRC_CONFIG = {
-  squareOneUrl: "https://www.squareone.ca/tenant/canada",
+  squareOneUrl: "https://www.squareone.ca/waterloorentcheck",
   contractCheckUrl: "https://contractcheck.ca/",
   premiumReportUrl: "",
-  affiliateEnabled: false,
+  affiliateEnabled: true,
   analyticsId: ""
 };
