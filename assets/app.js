@@ -99,7 +99,7 @@
   const contract = document.querySelectorAll("[data-contract-check]");
   contract.forEach(a => { a.href = cfg.contractCheckUrl || "https://contractcheck.ca/"; a.addEventListener("click", () => track("outbound_lease_review")); });
   document.querySelectorAll("[data-affiliate-note]").forEach(el => {
-    el.textContent = cfg.affiliateEnabled ? "We may earn a referral commission if you purchase through a partner link. This does not change your price." : "External services are optional. Referral monetization can be enabled after partner approval.";
+    el.textContent = cfg.affiliateEnabled ? "Square One currently provides a $10 account credit if you purchase an eligible tenant insurance policy through our link. We may earn a referral fee." : "External services are optional. Referral monetization can be enabled after partner approval.";
   });
 
   document.querySelectorAll("[data-track]").forEach(el => el.addEventListener("click", () => track(el.dataset.track)));

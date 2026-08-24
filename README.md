@@ -24,4 +24,4 @@ Upload the contents of this folder to the root of the existing GitHub repository
 ## V2.6 monetization
 - Square One affiliate tracking enabled via `https://www.squareone.ca/waterloorentcheck`.
 - Tenant-insurance CTAs are shown on the main result area and building pages.
-- Affiliate disclosure remains visible; no customer-credit claim is shown until Square One confirms the incentive.
+- Square One's $10 account credit incentive is enabled and shown in the tenant-insurance CTA; the affiliate disclosure remains visible.
