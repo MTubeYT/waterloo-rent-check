@@ -1,96 +1,92 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en-CA">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="google-site-verification" content="jL_cnYH_pzaVinmPEiFJb0tXjcKQHQM1-AScLOkk7Ss" />
-  <title>Waterloo Rent Check — Is your student rent fair?</title>
-  <meta name="description" content="Check whether a Waterloo student rental or sublet looks fairly priced. Free beta estimator for UW and Laurier renters, plus building-specific pages." />
-  <link rel="canonical" href="https://waterloo-rent-check.netlify.app/" />
-  <link rel="stylesheet" href="/assets/styles.css" />
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTY65129NR"></script>
-  <script>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="jL_cnYH_pzaVinmPEiFJb0tXjcKQHQM1-AScLOkk7Ss" name="google-site-verification"/>
+<title>Waterloo Student Housing Rent &amp; Reviews 2026 | Rent Check</title>
+<meta content="Compare 2026 Waterloo student housing rent, residence reviews and current asking-price examples near UW and Laurier. Check ICON, Society 145, King Street Towers and more." name="description"/>
+<link href="https://waterloo-rent-check.netlify.app/" rel="canonical"/>
+<link href="/assets/styles.css" rel="stylesheet"/>
+<!-- Google Analytics -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-ZTY65129NR"></script>
+<script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-ZTY65129NR');
   </script>
-</head>
+<meta content="index,follow,max-image-preview:large" name="robots"/><meta content="website" property="og:type"/><meta content="Waterloo Student Housing Rent &amp; Reviews 2026 | Rent Check" property="og:title"/><meta content="Compare 2026 Waterloo student housing rent, residence reviews and current asking-price examples near UW and Laurier. Check ICON, Society 145, King Street Towers and more." property="og:description"/><meta content="https://waterloo-rent-check.netlify.app/" property="og:url"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Waterloo Rent Check", "url": "https://waterloo-rent-check.netlify.app/", "description": "Compare 2026 Waterloo student housing rent, residence reviews and current asking-price examples near UW and Laurier. Check ICON, Society 145, King Street Towers and more."}</script></head>
 <body>
-  <nav class="nav shell">
-    <a class="brand" href="/"><span class="brand-mark">W</span> Waterloo Rent Check</a>
-    <div class="nav-links"><a href="#market">Market data</a><a href="#buildings">Buildings</a><a href="#submit">Submit your rent</a><a href="#faq">FAQ</a></div>
-  </nav>
-
-  <main>
-    <section class="hero shell">
-      <div class="hero-copy">
-        <span class="badge">Built for UW + Laurier renters</span>
-        <h1>Is that Waterloo rent <em>actually</em> a good deal?</h1>
-        <p class="lede">Enter the price and setup. Get a quick fair-range estimate before committing to an expensive lease or sublet.</p>
-        <div class="trust-row"><span>✓ No signup</span><span>✓ Under 60 seconds</span><span>✓ Free</span></div>
-      </div>
-
-      <form id="rent-checker" class="checker-card">
-        <div class="field wide"><label for="rent">Monthly asking rent</label><div class="money-input"><span>$</span><input id="rent" name="rent" inputmode="numeric" value="950" pattern="[0-9]*" required /><span>CAD</span></div></div>
-        <div class="field wide"><label for="building">Building</label><select id="building" name="building"><option value="other">Other / not listed</option><option value="preston-house">Preston House</option><option value="icon-waterloo">ICON Waterloo</option><option value="society-145">Society 145</option><option value="king-street-towers">King Street Towers</option><option value="myrez-on-lester">MyRez on Lester</option><option value="wcri-fenwick">WCRI Fenwick</option><option value="wcri-cck">WCRI CCK</option><option value="linden-village">Linden Village</option><option value="275-larch">275 Larch Street</option><option value="bridgeport-house">Bridgeport House</option></select></div>
-        <div class="field"><label for="type">Housing type</label><select id="type" name="type"><option value="shared">Private room in shared apartment</option><option value="basement">Basement unit</option><option value="studio">Studio</option><option value="apartment">Private apartment</option></select></div>
-        <div class="field"><label for="term">Term</label><select id="term" name="term"><option value="fall">Fall (Sep–Dec)</option><option value="winter">Winter (Jan–Apr)</option><option value="spring">Spring / Summer (May–Aug)</option></select></div>
-        <div class="field wide"><label for="distance">Walk / transit time to UW</label><select id="distance" name="distance"><option value="under5">Under 5 minutes</option><option value="5to15" selected>5–15 minutes</option><option value="15to30">15–30 minutes</option><option value="over30">30+ minutes</option></select></div>
-        <div class="extras wide"><span class="extras-title">Included / features</span><label><input type="checkbox" name="privateBathroom" /> Private bathroom</label><label><input type="checkbox" name="utilitiesIncluded" checked /> Utilities included</label><label><input type="checkbox" name="furnished" checked /> Furnished</label><label><input type="checkbox" name="parking" /> Parking included</label></div>
-        <button class="primary wide" type="submit">Check this rent →</button><p class="micro wide">Free beta estimate. No account required.</p>
-      </form>
-    </section>
-
-    <section id="result" class="result-card" hidden>
-      <div class="result-top"><div><span class="eyebrow">Your result</span><h2 data-verdict>Fair</h2><p data-description></p></div><div class="score-pill"><span>Estimated fair range</span><strong data-range></strong><small data-mid></small></div></div>
-      <div class="delta-row"><div><span>Asking rent</span><strong data-asking></strong></div><div><span>Vs. benchmark</span><strong data-diff></strong></div><div><span>4-month impact</span><strong data-impact></strong></div></div>
-      <div class="money-zone"><div><span class="eyebrow">Before you sign</span><h3>Use the rent check to make a better decision.</h3><p>If the place looks reasonable, the next expensive mistakes usually happen in the lease, insurance, or move-in stage.</p></div><div class="cta-stack"><a class="primary" data-square-one target="_blank" rel="noopener noreferrer">Get tenant insurance + $10 credit →</a><a class="secondary" data-contract-check target="_blank" rel="noopener noreferrer">Check a Canadian lease →</a><span class="affiliate-note" data-affiliate-note></span></div></div>
-      <div class="market-reference" data-market-reference hidden><div><span class="eyebrow">Current public snapshot</span><strong data-market-copy></strong><small>Checked Aug 23, 2026. Asking prices only; see the building page for setup and sources.</small></div><a class="secondary" data-market-link href="#">See comparables →</a></div>
-      <div class="beta-note"><strong>Beta, not an appraisal.</strong> <span data-building-line></span> The current benchmark starts from public UW off-campus housing estimates and transparent feature/season adjustments.</div>
-    </section>
-
-
-    <section id="market" class="section shell market-section"><span class="eyebrow">2026 market snapshot</span><h2>What current public asking prices actually look like.</h2><p class="section-copy">Checked Aug 23, 2026. These are dated asking-price snapshots from public property pages and rental listings, not signed-lease medians. Click a building for the comparable setups and sources.</p><div class="table-wrap"><table class="market-table market-overview"><thead><tr><th>Building</th><th>Address</th><th>Current snapshot</th></tr></thead><tbody><tr><td><a href="/buildings/preston-house.html">Preston House</a></td><td>315 King St N</td><td><strong>Current public price: $1,150 private room</strong></td></tr><tr><td><a href="/buildings/icon-waterloo.html">ICON Waterloo</a></td><td>330 Phillip St</td><td><strong>Current rooms around $1,149–$1,350</strong></td></tr><tr><td><a href="/buildings/society-145.html">Society 145</a></td><td>145 Columbia St W</td><td><strong>Current whole-unit asks around $2,250–$2,400</strong></td></tr><tr><td><a href="/buildings/king-street-towers.html">King Street Towers</a></td><td>333 / 339 King St N</td><td><strong>Official from $750; current ensuite asks ~$1,200</strong></td></tr><tr><td><a href="/buildings/myrez-on-lester.html">MyRez on Lester</a></td><td>181 Lester St</td><td><strong>Official private rooms $1,060–$1,350</strong></td></tr><tr><td><a href="/buildings/wcri-fenwick.html">WCRI Fenwick</a></td><td>280 Phillip St</td><td><strong>All-inclusive shared rooms from $949</strong></td></tr><tr><td><a href="/buildings/wcri-cck.html">WCRI CCK</a></td><td>268 Phillip St</td><td><strong>All-inclusive rooms $759–$869</strong></td></tr><tr><td><a href="/buildings/linden-village.html">Linden Village</a></td><td>203 Lester St</td><td><strong>Current promo rooms $622–$795</strong></td></tr><tr><td><a href="/buildings/275-larch.html">275 Larch Street</a></td><td>275 Larch St</td><td><strong>Rooms from $800; 2BR units ~$1,875–$2,350</strong></td></tr><tr><td><a href="/buildings/bridgeport-house.html">Bridgeport House</a></td><td>328 Regina St N</td><td><strong>Private $1,030; shared option $699</strong></td></tr></tbody></table></div><p class="market-footnote">Prices move fast in Waterloo, especially by term. The point is not to pretend one number is “the market”; it is to give you better comparables than guessing.</p></section>
-    <section id="buildings" class="section shell"><span class="eyebrow">Building pages</span><h2>Compare popular Waterloo student buildings.</h2><p class="section-copy">Each page combines current public asking-price examples with the rent checker. More building pages also give Google and Bing useful, specific searches to match.</p><div class="card-grid">
-      <a class="building-card" href="/buildings/preston-house.html"><span class="kicker">315 King St N</span><h3>Preston House</h3><p>Current public price: $1,150 private room</p><span class="go">See 2026 price snapshot →</span></a>
-      <a class="building-card" href="/buildings/icon-waterloo.html"><span class="kicker">330 Phillip St</span><h3>ICON Waterloo</h3><p>Current rooms around $1,149–$1,350</p><span class="go">See 2026 price snapshot →</span></a>
-      <a class="building-card" href="/buildings/society-145.html"><span class="kicker">145 Columbia St W</span><h3>Society 145</h3><p>Current whole-unit asks around $2,250–$2,400</p><span class="go">See 2026 price snapshot →</span></a>
-      <a class="building-card" href="/buildings/king-street-towers.html"><span class="kicker">333 / 339 King St N</span><h3>King Street Towers</h3><p>Official from $750; current ensuite asks ~$1,200</p><span class="go">See 2026 price snapshot →</span></a>
-      <a class="building-card" href="/buildings/myrez-on-lester.html"><span class="kicker">181 Lester St</span><h3>MyRez on Lester</h3><p>Official private rooms $1,060–$1,350</p><span class="go">See 2026 price snapshot →</span></a>
-      <a class="building-card" href="/buildings/wcri-fenwick.html"><span class="kicker">280 Phillip St</span><h3>WCRI Fenwick</h3><p>All-inclusive shared rooms from $949</p><span class="go">See 2026 price snapshot →</span></a>
-      <a class="building-card" href="/buildings/wcri-cck.html"><span class="kicker">268 Phillip St</span><h3>WCRI CCK</h3><p>All-inclusive rooms $759–$869</p><span class="go">See 2026 price snapshot →</span></a>
-      <a class="building-card" href="/buildings/linden-village.html"><span class="kicker">203 Lester St</span><h3>Linden Village</h3><p>Current promo rooms $622–$795</p><span class="go">See 2026 price snapshot →</span></a>
-      <a class="building-card" href="/buildings/275-larch.html"><span class="kicker">275 Larch St</span><h3>275 Larch Street</h3><p>Rooms from $800; 2BR units ~$1,875–$2,350</p><span class="go">See 2026 price snapshot →</span></a>
-      <a class="building-card" href="/buildings/bridgeport-house.html"><span class="kicker">328 Regina St N</span><h3>Bridgeport House</h3><p>Private $1,030; shared option $699</p><span class="go">See 2026 price snapshot →</span></a>
-    </div></section>
-
-    <section class="section shell"><span class="eyebrow">Why this works</span><h2>The useful part gets better as people use it.</h2><div class="three-grid"><article><strong>01</strong><h3>Free estimate</h3><p>A renter gets value immediately without creating an account.</p></article><article><strong>02</strong><h3>Anonymous rent data</h3><p>Users can contribute the price they were actually offered, giving us building-level comparables.</p></article><article><strong>03</strong><h3>High-intent referrals</h3><p>People checking a lease are close to spending money on housing-related services, which is where monetization fits naturally.</p></article></div></section>
-
-    <section id="submit" class="section shell"><div class="submit-panel"><div><span class="eyebrow">Help build the dataset</span><h2>What rent were you offered?</h2><p>No name, student number, phone number, or account required. The goal is simply to build better Waterloo comparables.</p></div>
-      <form class="submission-form" name="rent-submission" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="rent-submission" /><p hidden><label>Don’t fill this out: <input name="bot-field" /></label></p>
-        <div class="field"><label>Building</label><select name="building" required><option value="">Choose…</option><option>Preston House</option><option>ICON Waterloo</option><option>Society 145</option><option>King Street Towers</option><option>MyRez on Lester</option><option>WCRI Fenwick</option><option>WCRI CCK</option><option>Linden Village</option><option>275 Larch Street</option><option>Bridgeport House</option><option>Other</option></select></div>
-        <div class="field"><label>Monthly rent (CAD)</label><input name="monthly-rent" inputmode="numeric" placeholder="950" required /></div>
-        <div class="field"><label>Term</label><select name="term" required><option>Fall</option><option>Winter</option><option>Spring / Summer</option></select></div>
-        <div class="field"><label>Room type</label><select name="room-type" required><option>Private room in shared unit</option><option>Shared room</option><option>Studio</option><option>1-bedroom</option><option>Other</option></select></div>
-        <div class="field"><label>Year offered</label><input name="year" inputmode="numeric" value="2026" required /></div>
-        <div class="field"><label>Utilities included?</label><select name="utilities"><option>Yes</option><option>No</option><option>Some / unsure</option></select></div>
-        <button class="primary full" type="submit" data-track="rent_submission">Submit anonymously →</button><p class="form-note full">By submitting, you confirm the information is based on a real rental or sublet offer. Do not include anyone’s personal information.</p>
-      </form></div></section>
-
-    <section id="faq" class="section shell"><span class="eyebrow">FAQ</span><h2>Before you trust the number.</h2><div class="faq">
-      <details><summary>Is this an appraisal?</summary><p>No. It is a beta comparison tool, not professional real-estate or legal advice.</p></details>
-      <details><summary>Why does the term matter?</summary><p>Waterloo student housing demand changes materially by academic term, especially for sublets.</p></details>
-      <details><summary>Will building-specific prices appear?</summary><p>Yes, once enough usable submissions exist. Until then, the site avoids pretending it has a reliable building median.</p></details>
-      <details><summary>How does the site make money?</summary><p>The free checker can refer users to relevant optional housing services. A paid building report can be tested later once enough community data exists to make it worth paying for.</p></details>
-    </div></section>
-
-    <section class="sources shell"><h2>How the price data is sourced</h2><p>Waterloo Rent Check uses public 2026 asking prices from official property pages, WCRI published housing charges, and current public rental listings. Asking prices are displayed with their setup and date context; anonymous user-submitted offers remain a separate dataset.</p><div class="source-links"><a href="https://wcri.coop/housing-charges/" target="_blank" rel="noopener">WCRI 2026-27 housing charges ↗</a><a href="https://uwaterloo.ca/off-campus-housing/before-you-rent" target="_blank" rel="noopener">UW off-campus housing guidance ↗</a><a href="https://www.ontario.ca/page/guide-ontarios-standard-lease" target="_blank" rel="noopener">Ontario standard lease guide ↗</a></div></section>
-  </main>
-
-  <footer class="footer shell"><div><strong>Waterloo Rent Check</strong><p>Independent beta tool. Not affiliated with the University of Waterloo, Wilfrid Laurier University, or the buildings listed.</p></div><p>Estimates are informational only. Verify lease terms, property details, and any service before paying.</p><p class="footer-links"><a href="/privacy.html">Privacy Policy</a></p></footer>
-  <script src="/assets/config.js"></script><script src="/assets/app.js"></script>
+<nav class="nav shell">
+<a class="brand" href="/"><span class="brand-mark">W</span> Waterloo Rent Check</a>
+<div class="nav-links"><a href="#market">Market data</a><a href="#buildings">Buildings</a><a href="#submit">Submit your rent</a><a href="#faq">FAQ</a><a href="/guides/waterloo-student-housing-reviews.html">Reviews</a></div>
+</nav>
+<main>
+<section class="hero shell">
+<div class="hero-copy">
+<span class="badge">Built for UW + Laurier renters</span>
+<h1>Waterloo student housing rent: is that price <em>actually</em> a good deal?</h1>
+<p class="lede">Compare your rent, then dig into 2026 price snapshots and renter-focused guides for popular Waterloo residences near UW and Laurier.</p>
+<div class="trust-row"><span>✓ No signup</span><span>✓ Under 60 seconds</span><span>✓ Free</span></div>
+</div>
+<form class="checker-card" id="rent-checker">
+<div class="field wide"><label for="rent">Monthly asking rent</label><div class="money-input"><span>$</span><input id="rent" inputmode="numeric" name="rent" pattern="[0-9]*" required="" value="950"/><span>CAD</span></div></div>
+<div class="field wide"><label for="building">Building</label><select id="building" name="building"><option value="other">Other / not listed</option><option value="preston-house">Preston House</option><option value="icon-waterloo">ICON Waterloo</option><option value="society-145">Society 145</option><option value="king-street-towers">King Street Towers</option><option value="myrez-on-lester">MyRez on Lester</option><option value="wcri-fenwick">WCRI Fenwick</option><option value="wcri-cck">WCRI CCK</option><option value="linden-village">Linden Village</option><option value="275-larch">275 Larch Street</option><option value="bridgeport-house">Bridgeport House</option></select></div>
+<div class="field"><label for="type">Housing type</label><select id="type" name="type"><option value="shared">Private room in shared apartment</option><option value="basement">Basement unit</option><option value="studio">Studio</option><option value="apartment">Private apartment</option></select></div>
+<div class="field"><label for="term">Term</label><select id="term" name="term"><option value="fall">Fall (Sep–Dec)</option><option value="winter">Winter (Jan–Apr)</option><option value="spring">Spring / Summer (May–Aug)</option></select></div>
+<div class="field wide"><label for="distance">Walk / transit time to UW</label><select id="distance" name="distance"><option value="under5">Under 5 minutes</option><option selected="" value="5to15">5–15 minutes</option><option value="15to30">15–30 minutes</option><option value="over30">30+ minutes</option></select></div>
+<div class="extras wide"><span class="extras-title">Included / features</span><label><input name="privateBathroom" type="checkbox"/> Private bathroom</label><label><input checked="" name="utilitiesIncluded" type="checkbox"/> Utilities included</label><label><input checked="" name="furnished" type="checkbox"/> Furnished</label><label><input name="parking" type="checkbox"/> Parking included</label></div>
+<button class="primary wide" type="submit">Check this rent →</button><p class="micro wide">Free beta estimate. No account required.</p>
+</form>
+</section>
+<section class="result-card" hidden="" id="result">
+<div class="result-top"><div><span class="eyebrow">Your result</span><h2 data-verdict="">Fair</h2><p data-description=""></p></div><div class="score-pill"><span>Estimated fair range</span><strong data-range=""></strong><small data-mid=""></small></div></div>
+<div class="delta-row"><div><span>Asking rent</span><strong data-asking=""></strong></div><div><span>Vs. benchmark</span><strong data-diff=""></strong></div><div><span>4-month impact</span><strong data-impact=""></strong></div></div>
+<div class="money-zone"><div><span class="eyebrow">Before you sign</span><h3>Use the rent check to make a better decision.</h3><p>If the place looks reasonable, the next expensive mistakes usually happen in the lease, insurance, or move-in stage.</p></div><div class="cta-stack"><a class="primary" data-square-one="" rel="noopener noreferrer" target="_blank">Get tenant insurance + $10 credit →</a><a class="secondary" data-contract-check="" rel="noopener noreferrer" target="_blank">Check a Canadian lease →</a><span class="affiliate-note" data-affiliate-note=""></span></div></div>
+<div class="market-reference" data-market-reference="" hidden=""><div><span class="eyebrow">Current public snapshot</span><strong data-market-copy=""></strong><small>Checked Aug 23, 2026. Asking prices only; see the building page for setup and sources.</small></div><a class="secondary" data-market-link="" href="#">See comparables →</a></div>
+<div class="beta-note"><strong>Beta, not an appraisal.</strong> <span data-building-line=""></span> The current benchmark starts from public UW off-campus housing estimates and transparent feature/season adjustments.</div>
+</section>
+<section class="section shell market-section" id="market"><span class="eyebrow">2026 market snapshot</span><h2>What current public asking prices actually look like.</h2><p class="section-copy">Most snapshots were checked Aug 23, 2026; King Street Towers pricing was refreshed Sep 2, 2026. These are dated asking-price or official advertised snapshots, not signed-lease medians. Click a building for comparable setups and sources.</p><div class="table-wrap"><table class="market-table market-overview"><thead><tr><th>Building</th><th>Address</th><th>Current snapshot</th></tr></thead><tbody><tr><td><a href="/buildings/preston-house.html">Preston House</a></td><td>315 King St N</td><td><strong>Current public price: $1,150 private room</strong></td></tr><tr><td><a href="/buildings/icon-waterloo.html">ICON Waterloo</a></td><td>330 Phillip St</td><td><strong>Current rooms around $1,149–$1,350</strong></td></tr><tr><td><a href="/buildings/society-145.html">Society 145</a></td><td>145 Columbia St W</td><td><strong>Current whole-unit asks around $2,250–$2,400</strong></td></tr><tr><td><a href="/buildings/king-street-towers.html">King Street Towers</a></td><td>333 / 339 King St N</td><td><strong>Official shared $750; private $1,060–$1,100</strong></td></tr><tr><td><a href="/buildings/myrez-on-lester.html">MyRez on Lester</a></td><td>181 Lester St</td><td><strong>Official private rooms $1,060–$1,350</strong></td></tr><tr><td><a href="/buildings/wcri-fenwick.html">WCRI Fenwick</a></td><td>280 Phillip St</td><td><strong>All-inclusive shared rooms from $949</strong></td></tr><tr><td><a href="/buildings/wcri-cck.html">WCRI CCK</a></td><td>268 Phillip St</td><td><strong>All-inclusive rooms $759–$869</strong></td></tr><tr><td><a href="/buildings/linden-village.html">Linden Village</a></td><td>203 Lester St</td><td><strong>Current promo rooms $622–$795</strong></td></tr><tr><td><a href="/buildings/275-larch.html">275 Larch Street</a></td><td>275 Larch St</td><td><strong>Rooms from $800; 2BR units ~$1,875–$2,350</strong></td></tr><tr><td><a href="/buildings/bridgeport-house.html">Bridgeport House</a></td><td>328 Regina St N</td><td><strong>Private $1,030; shared option $699</strong></td></tr></tbody></table></div><p class="market-footnote">Prices move fast in Waterloo, especially by term. The point is not to pretend one number is “the market”; it is to give you better comparables than guessing.</p></section>
+<section class="section shell" id="residence-searches"><span class="eyebrow">Popular residence searches</span><h2>Start with the buildings students are already searching for.</h2><p class="section-copy">Start with three of the most-searched Waterloo student housing names. These pages answer rent, address, utilities and review-intent questions in one place.</p><div class="search-cluster">
+<a class="search-card" data-track="seo_cluster_click" href="/buildings/icon-waterloo.html"><span class="query">ICON Waterloo reviews</span><strong>330 Phillip St rent + renter guide</strong><span>Prices, utilities, amenities and student review themes →</span></a>
+<a class="search-card" data-track="seo_cluster_click" href="/buildings/society-145.html"><span class="query">Society 145 reviews</span><strong>145 Columbia St W rent + renter guide</strong><span>Prices, utilities and community review themes →</span></a>
+<a class="search-card" data-track="seo_cluster_click" href="/buildings/king-street-towers.html"><span class="query">King Street Towers Tower 1 &amp; 2</span><strong>333 / 339 King St N pricing + reviews</strong><span>Current official pricing, lease details and renter themes →</span></a>
+<a class="search-card" data-track="seo_cluster_click" href="/guides/waterloo-student-housing-reviews.html"><span class="query">Waterloo student housing reviews</span><strong>Compare popular residences near UW &amp; Laurier</strong><span>One page to jump between all 10 building guides →</span></a>
+</div></section><section class="section shell" id="buildings"><span class="eyebrow">Building pages</span><h2>Compare popular Waterloo student buildings.</h2><p class="section-copy">Each residence guide combines current public asking-price examples, address and building facts with the rent checker. The most-searched buildings also include community review summaries and quick answers.</p><div class="card-grid">
+<a class="building-card" href="/buildings/preston-house.html"><span class="kicker">315 King St N</span><h3>Preston House</h3><p>Current public price: $1,150 private room</p><span class="go">See 2026 price snapshot →</span></a>
+<a class="building-card" href="/buildings/icon-waterloo.html"><span class="kicker">330 Phillip St</span><h3>ICON Waterloo</h3><p>Current rooms around $1,149–$1,350</p><span class="go">See 2026 price snapshot →</span></a>
+<a class="building-card" href="/buildings/society-145.html"><span class="kicker">145 Columbia St W</span><h3>Society 145</h3><p>Current whole-unit asks around $2,250–$2,400</p><span class="go">See 2026 price snapshot →</span></a>
+<a class="building-card" href="/buildings/king-street-towers.html"><span class="kicker">333 / 339 King St N</span><h3>King Street Towers</h3><p>Official shared $750; private $1,060–$1,100</p><span class="go">See rent, reviews &amp; Tower 1/2 details →</span></a>
+<a class="building-card" href="/buildings/myrez-on-lester.html"><span class="kicker">181 Lester St</span><h3>MyRez on Lester</h3><p>Official private rooms $1,060–$1,350</p><span class="go">See 2026 price snapshot →</span></a>
+<a class="building-card" href="/buildings/wcri-fenwick.html"><span class="kicker">280 Phillip St</span><h3>WCRI Fenwick</h3><p>All-inclusive shared rooms from $949</p><span class="go">See 2026 price snapshot →</span></a>
+<a class="building-card" href="/buildings/wcri-cck.html"><span class="kicker">268 Phillip St</span><h3>WCRI CCK</h3><p>All-inclusive rooms $759–$869</p><span class="go">See 2026 price snapshot →</span></a>
+<a class="building-card" href="/buildings/linden-village.html"><span class="kicker">203 Lester St</span><h3>Linden Village</h3><p>Current promo rooms $622–$795</p><span class="go">See 2026 price snapshot →</span></a>
+<a class="building-card" href="/buildings/275-larch.html"><span class="kicker">275 Larch St</span><h3>275 Larch Street</h3><p>Rooms from $800; 2BR units ~$1,875–$2,350</p><span class="go">See 2026 price snapshot →</span></a>
+<a class="building-card" href="/buildings/bridgeport-house.html"><span class="kicker">328 Regina St N</span><h3>Bridgeport House</h3><p>Private $1,030; shared option $699</p><span class="go">See 2026 price snapshot →</span></a>
+</div></section>
+<section class="section shell"><span class="eyebrow">Why this works</span><h2>The useful part gets better as people use it.</h2><div class="three-grid"><article><strong>01</strong><h3>Free estimate</h3><p>A renter gets value immediately without creating an account.</p></article><article><strong>02</strong><h3>Anonymous rent data</h3><p>Users can contribute the price they were actually offered, giving us building-level comparables.</p></article><article><strong>03</strong><h3>High-intent referrals</h3><p>People checking a lease are close to spending money on housing-related services, which is where monetization fits naturally.</p></article></div></section>
+<section class="section shell" id="submit"><div class="submit-panel"><div><span class="eyebrow">Help build the dataset</span><h2>What rent were you offered?</h2><p>No name, student number, phone number, or account required. The goal is simply to build better Waterloo comparables.</p></div>
+<form action="/thanks.html" class="submission-form" data-netlify="true" method="POST" name="rent-submission" netlify-honeypot="bot-field">
+<input name="form-name" type="hidden" value="rent-submission"/><p hidden=""><label>Don’t fill this out: <input name="bot-field"/></label></p>
+<div class="field"><label>Building</label><select name="building" required=""><option value="">Choose…</option><option>Preston House</option><option>ICON Waterloo</option><option>Society 145</option><option>King Street Towers</option><option>MyRez on Lester</option><option>WCRI Fenwick</option><option>WCRI CCK</option><option>Linden Village</option><option>275 Larch Street</option><option>Bridgeport House</option><option>Other</option></select></div>
+<div class="field"><label>Monthly rent (CAD)</label><input inputmode="numeric" name="monthly-rent" placeholder="950" required=""/></div>
+<div class="field"><label>Term</label><select name="term" required=""><option>Fall</option><option>Winter</option><option>Spring / Summer</option></select></div>
+<div class="field"><label>Room type</label><select name="room-type" required=""><option>Private room in shared unit</option><option>Shared room</option><option>Studio</option><option>1-bedroom</option><option>Other</option></select></div>
+<div class="field"><label>Year offered</label><input inputmode="numeric" name="year" required="" value="2026"/></div>
+<div class="field"><label>Utilities included?</label><select name="utilities"><option>Yes</option><option>No</option><option>Some / unsure</option></select></div>
+<button class="primary full" data-track="rent_submission" type="submit">Submit anonymously →</button><p class="form-note full">By submitting, you confirm the information is based on a real rental or sublet offer. Do not include anyone’s personal information.</p>
+</form></div></section>
+<section class="section shell" id="faq"><span class="eyebrow">FAQ</span><h2>Before you trust the number.</h2><div class="faq">
+<details><summary>Is this an appraisal?</summary><p>No. It is a beta comparison tool, not professional real-estate or legal advice.</p></details>
+<details><summary>Why does the term matter?</summary><p>Waterloo student housing demand changes materially by academic term, especially for sublets.</p></details>
+<details><summary>Will building-specific prices appear?</summary><p>Yes, once enough usable submissions exist. Until then, the site avoids pretending it has a reliable building median.</p></details>
+<details><summary>How does the site make money?</summary><p>The free checker can refer users to relevant optional housing services. A paid building report can be tested later once enough community data exists to make it worth paying for.</p></details>
+</div></section>
+<section class="sources shell"><h2>How the price data is sourced</h2><p>Waterloo Rent Check uses public 2026 asking prices from official property pages, WCRI published housing charges, and current public rental listings. Asking prices are displayed with their setup and date context; anonymous user-submitted offers remain a separate dataset.</p><div class="source-links"><a href="https://wcri.coop/housing-charges/" rel="noopener" target="_blank">WCRI 2026-27 housing charges ↗</a><a href="https://uwaterloo.ca/off-campus-housing/before-you-rent" rel="noopener" target="_blank">UW off-campus housing guidance ↗</a><a href="https://www.ontario.ca/page/guide-ontarios-standard-lease" rel="noopener" target="_blank">Ontario standard lease guide ↗</a></div></section>
+</main>
+<footer class="footer shell"><div><strong>Waterloo Rent Check</strong><p>Independent beta tool. Not affiliated with the University of Waterloo, Wilfrid Laurier University, or the buildings listed.</p></div><p>Estimates are informational only. Verify lease terms, property details, and any service before paying.</p><p class="footer-links"><a href="/privacy.html">Privacy Policy</a></p></footer>
+<script src="/assets/config.js"></script><script src="/assets/app.js"></script>
 </body>
 </html>

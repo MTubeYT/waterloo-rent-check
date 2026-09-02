@@ -25,3 +25,15 @@ Upload the contents of this folder to the root of the existing GitHub repository
 - Square One affiliate tracking enabled via `https://www.squareone.ca/waterloorentcheck`.
 - Tenant-insurance CTAs are shown on the main result area and building pages.
 - Square One's $10 account credit incentive is enabled and shown in the tenant-insurance CTA; the affiliate disclosure remains visible.
+
+
+## V2.8 SEO update (Sep 2, 2026)
+- Added search-intent content for ICON Waterloo, Society 145, and King Street Towers based on early Search Console impressions.
+- Added balanced community-review summaries with source links and clear anecdotal disclaimers.
+- Added quick-answer sections for address, utilities, current pricing and common review questions.
+- Added FAQ + breadcrumb structured data on the three priority building pages.
+- Added a Waterloo student housing reviews hub linking all building guides.
+- Added stronger internal links from the homepage.
+- Refreshed King Street Towers official Sep 2026 pricing.
+- Fixed robots.txt sitemap URL (v2.7 still pointed at YOURDOMAIN.ca).
+- Updated sitemap lastmod values for changed pages.
