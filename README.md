@@ -1,39 +1,20 @@
-# Waterloo Rent Check V2.5
+# Waterloo Rent Check
 
-V2.5 shifts the project from infrastructure setup toward searchable market content.
+A student-focused web application for comparing rental offers and exploring student housing in Waterloo, Ontario.
 
-## What changed
+## Features
+- Interactive rent-check calculator with building-specific publicly advertised asking-price snapshots.
+- Ten building guides and student housing review pages.
+- Anonymous rent-offer submission via Netlify Forms.
+- Responsive front end, sitemap, structured data and search indexing workflow.
 
-- Expanded from 4 to **10 building-specific SEO pages**.
-- Added a **2026 public asking-price snapshot** section to the homepage.
-- Added current public pricing tables and source links to every building page.
-- Expanded the rent-checker and anonymous-submission building lists.
-- When a user selects a known building, the result now surfaces that building's current public price snapshot without pretending it is a statistically reliable median.
-- Updated sitemap and IndexNow workflow to include all new pages.
-- Kept GA4, Search Console verification, Netlify Forms, privacy policy and IndexNow key from V2.4.
+## Stack
+HTML, CSS, JavaScript, Netlify Forms, GitHub Actions, IndexNow.
 
-## Important data rule
+## Run locally
+Open `index.html` in a browser, or run `python -m http.server 8000` in the repository root and visit `http://localhost:8000`. Netlify-hosted form processing requires deployment.
 
-Public asking prices are labeled as dated snapshots, **not signed-lease medians**. User-submitted rent offers remain separate until there are enough comparable records to justify building-level statistics.
+## Data and deployment
+Public asking prices are dated snapshots, not verified signed-lease medians. They may be outdated. This is informational software, not a property appraisal. Existing deployment settings, affiliate links and indexing workflow are retained from v2.9. Review those settings before connecting a new deployment or publishing under a different domain.
 
-## Deployment
-
-Upload the contents of this folder to the root of the existing GitHub repository and commit. Netlify should deploy automatically. The GitHub IndexNow action will notify supported search engines after the push.
-
-
-## V2.6 monetization
-- Square One affiliate tracking enabled via `https://www.squareone.ca/waterloorentcheck`.
-- Tenant-insurance CTAs are shown on the main result area and building pages.
-- Square One's $10 account credit incentive is enabled and shown in the tenant-insurance CTA; the affiliate disclosure remains visible.
-
-
-## V2.8 SEO update (Sep 2, 2026)
-- Added search-intent content for ICON Waterloo, Society 145, and King Street Towers based on early Search Console impressions.
-- Added balanced community-review summaries with source links and clear anecdotal disclaimers.
-- Added quick-answer sections for address, utilities, current pricing and common review questions.
-- Added FAQ + breadcrumb structured data on the three priority building pages.
-- Added a Waterloo student housing reviews hub linking all building guides.
-- Added stronger internal links from the homepage.
-- Refreshed King Street Towers official Sep 2026 pricing.
-- Fixed robots.txt sitemap URL (v2.7 still pointed at YOURDOMAIN.ca).
-- Updated sitemap lastmod values for changed pages.
+See [the original project notes](docs/original-readme.md) and [v2.9 release notes](README-v2.9.md).
